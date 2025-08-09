@@ -1,0 +1,7 @@
+l_celcius=(36.5, 37.0, 39.2, 35.6, 38.7)
+k=map(lambda i:(i+(9/5)+32),l_celcius)
+result=list(k)
+print(result)
+k2=filter(lambda i:i<=100,result)
+result2=list(k2)
+print(f"After filter:{result2}")
